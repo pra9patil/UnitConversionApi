@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.swp
+*.DS_Store
+TestResults/
+
+## Environment
+.env
+appsettings.Development.json
+
+## Rider / VS Code
+.idea/
+.vscode/
